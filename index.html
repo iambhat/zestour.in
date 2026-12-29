@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zestour! — Smart Indian Trip Planner</title>
+  <meta name="description" content="India's smartest collaborative trip planner for groups, solo explorers, and family yatras. Auto-routes trains, maps hidden gems, and splits expenses in Rupees." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-orange">Zestour</span><span class="logo-navy">!</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Explore</a>
+        <a href="#itinerary">How it Works</a>
+        <a href="#spotlight">Indian Routes</a>
+        <a href="#github">GitHub</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#download" class="btn btn-outline-pill">Download App (v2.1)</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg-shape"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow">Zestour! — Smart Indian Trip Planner</p>
+        <h1 class="hero-title">Plan Your Next Indian<br />Adventure, Together.</h1>
+        <p class="hero-subtitle">
+          India’s smartest collaborative trip planner for groups, solo explorers, and family yatras.
+          Auto-routes trains, maps hidden gems, and splits expenses in Rupees.
+        </p>
+
+        <p class="download-label">Download for Android</p>
+        <div class="cta-row">
+          <!-- Google Play Badge -->
+          <a href="#download" class="badge-btn badge-dark" aria-label="Get it on Google Play">
+            <svg width="20" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92z" fill="#32BBFF"/>
+              <path d="M17.229 8.563L13.792 12l3.437 3.437 3.884-2.208a1 1 0 0 0 0-1.74l-3.884-2.926z" fill="#FFBC00"/>
+              <path d="M3.609 22.186L13.792 12l3.437 3.437-12.61 7.167a1 1 0 0 1-1.01-.418z" fill="#F44336"/>
+              <path d="M17.229 8.563L4.619 1.396a1 1 0 0 0-1.01.418L13.792 12l3.437-3.437z" fill="#00E676"/>
+            </svg>
+            <div class="badge-text">
+              <span class="badge-small">GET IT ON</span>
+              <span class="badge-large">Google Play</span>
+            </div>
+          </a>
+
+          <!-- Android APK Badge -->
+          <a href="#download" class="badge-btn badge-dark" aria-label="Download Android APK">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#3DDC84">
+              <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67c-.19-.29-.55-.38-.84-.22-.3.16-.42.54-.26.85l1.84 3.18C4.83 10.72 3.55 12.68 3.1 15h17.8c-.45-2.32-1.73-4.28-3.3-5.52zM8.5 13a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+            </svg>
+            <div class="badge-text">
+              <span class="badge-small">Download for</span>
+              <span class="badge-large">Android APK</span>
+            </div>
+          </a>
+
+          <!-- Star on GitHub -->
+          <a href="https://github.com/iambhat/iambhat" target="_blank" rel="noopener" class="badge-btn badge-light">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#1b2a4a">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            <span class="badge-single">Star on GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="assets/hero-phones.png" alt="Chalo Android App Showcase" class="hero-img" onerror="this.src='https://placehold.co/680x510/fdf5ec/1b2a4a?text=Place+hero-phones.png+in+assets/'" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="trust-bar">
+    <div class="container">
+      <p>Trusted by <strong>50,000+</strong> Indian Travelers &nbsp;•&nbsp; <strong>4.8★</strong> on Play Store &nbsp;•&nbsp; Open-Source on GitHub</p>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2 class="section-title">Built for the Way India Travels</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-img-wrap">
+            <img src="assets/feature-railways.png" alt="Indian Railways and Road Optimizer" onerror="this.src='https://placehold.co/400x225/f5eee6/1b2a4a?text=feature-railways.png'" />
+          </div>
+          <h3>Indian Railways &amp; Road Optimizer</h3>
+          <p>Real-time IRCTC connection, train route combining, local auto/cab estimation.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-img-wrap feature-illustration-box">
+            <div class="mini-chat-ui">
+              <div class="pill-row">
+                <span class="chip orange">Spiti Valley</span>
+                <span class="chip navy">5 Travelers</span>
+              </div>
+              <div class="chip-soft">Split-Sourcing • ₹4,200/person</div>
+              <div class="avatar-stack">
+                <span class="av a1">A</span>
+                <span class="av a2">R</span>
+                <span class="av a3">P</span>
+                <span class="av a4">K</span>
+                <span class="av a5">+</span>
+              </div>
+            </div>
+          </div>
+          <h3>Collaborative Group Planning</h3>
+          <p>Live chat, shared day-by-day itineraries, instant UPI split tracking.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-img-wrap feature-illustration-box map-tint">
+            <div class="offline-card">
+              <div class="offline-badge">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e86f2c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 1l22 22"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/>
+                  <path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/>
+                </svg>
+              </div>
+              <span class="offline-text">Offline Maps Ready</span>
+            </div>
+          </div>
+          <h3>Offline-First for Remote Terrain</h3>
+          <p>Access maps and plans even without network in Spiti, Western Ghats, or remote valleys.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-img-wrap">
+            <img src="assets/feature-local.png" alt="Curated Local Experiences" onerror="this.src='https://placehold.co/400x225/f5eee6/1b2a4a?text=feature-local.png'" />
+          </div>
+          <h3>Curated Local Experiences</h3>
+          <p>Street food spots, offbeat heritage trails, and festival calendars.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Itinerary Section -->
+  <section id="itinerary" class="section section-tint">
+    <div class="container">
+      <h2 class="section-title">Create an Itinerary in 60 Seconds</h2>
+      <div class="itinerary-layout">
+        <div class="india-map-panel">
+          <div class="map-route-label golden">Golden Triangle</div>
+          <div class="map-route-label himachal">Himachal Backpacking</div>
+          <div class="map-route-label ghats">Western Ghats Monsoon</div>
+          <svg viewBox="0 0 260 280" class="route-svg" fill="none">
+            <path d="M125 45 C115 75, 130 95, 145 120" stroke="#e86f2c" stroke-width="3" stroke-dasharray="6 4"/>
+            <path d="M145 120 C110 155, 95 190, 118 235" stroke="#1b2a4a" stroke-width="3" stroke-dasharray="6 4"/>
+            <circle cx="125" cy="45" r="7" fill="#e86f2c"/>
+            <circle cx="145" cy="120" r="7" fill="#1b2a4a"/>
+            <circle cx="118" cy="235" r="7" fill="#2e9f76"/>
+          </svg>
+        </div>
+
+        <div class="day-cards-row">
+          <article class="day-card">
+            <h4>Day 1</h4>
+            <img src="assets/day1-taj.png" alt="Taj Mahal, Agra" onerror="this.src='https://placehold.co/300x220/e9eef5/1b2a4a?text=day1-taj.png'" />
+            <div class="day-meta">
+              <p class="route-name">Agra • Golden Triangle</p>
+              <p class="route-detail">Sunrise Taj Mahal &amp; Agra Fort</p>
+              <div class="budget-bar"><span style="width: 35%"></span></div>
+              <p class="budget-text">Budget: ₹2,500</p>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <h4>Day 2</h4>
+            <img src="assets/day2-spiti.png" alt="Spiti Valley" onerror="this.src='https://placehold.co/300x220/e9eef5/1b2a4a?text=day2-spiti.png'" />
+            <div class="day-meta">
+              <p class="route-name">Spiti • Himachal Pass</p>
+              <p class="route-detail">Kaza Road Trip &amp; Key Monastery</p>
+              <div class="budget-bar"><span style="width: 55%"></span></div>
+              <p class="budget-text">Budget: ₹4,200</p>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <h4>Day 3</h4>
+            <img src="assets/day3-kerala.png" alt="Kerala Backwaters" onerror="this.src='https://placehold.co/300x220/e9eef5/1b2a4a?text=day3-kerala.png'" />
+            <div class="day-meta">
+              <p class="route-name">Alleppey • Backwaters</p>
+              <p class="route-detail">Houseboat Cruise &amp; Local Meals</p>
+              <div class="budget-bar"><span style="width: 45%"></span></div>
+              <p class="budget-text">Budget: ₹3,800</p>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <h4>Day 4</h4>
+            <img src="assets/day4-jaipur.png" alt="Jaipur Hawa Mahal" onerror="this.src='https://placehold.co/300x220/e9eef5/1b2a4a?text=day4-jaipur.png'" />
+            <div class="day-meta">
+              <p class="route-name">Jaipur • Pink City</p>
+              <p class="route-detail">Hawa Mahal &amp; Heritage Bazaar</p>
+              <div class="budget-bar"><span style="width: 30%"></span></div>
+              <p class="budget-text">Budget: ₹2,200</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Spotlight Section -->
+  <section id="spotlight" class="section">
+    <div class="container spotlight-grid">
+      <div class="spotlight-copy">
+        <h2>Android App Interface<br />Spotlight</h2>
+        <p>
+          Keep your route builder, smart packing checklists, and rupee expense splitter
+          synced seamlessly—built natively for Android speed and battery life.
+        </p>
+        <div class="cta-row">
+          <a href="#download" class="badge-btn badge-dark">
+            <span class="badge-single">Google Play</span>
+          </a>
+          <a href="https://github.com/iambhat/iambhat" target="_blank" rel="noopener" class="badge-btn badge-light">
+            <span class="badge-single">Star on GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="spotlight-phones">
+        <div class="phone-mockup left">
+          <div class="phone-header">← Route Builder</div>
+          <div class="phone-item"><strong>Train: 12951 Rajdhani</strong><span>Confirmed • 16h 10m</span></div>
+          <div class="phone-item"><strong>Auto-Packing Checklist</strong><span>14 / 18 items ready</span></div>
+          <div class="phone-item"><strong>Offline Map Pack</strong><span>Himachal • 142 MB</span></div>
+        </div>
+        <div class="phone-mockup right">
+          <div class="phone-header">← Expense Splitter (₹)</div>
+          <div class="phone-item"><strong>Hotel &amp; Camps</strong><span>₹12,000 • Split 4 ways</span></div>
+          <div class="phone-item"><strong>Fuel &amp; Tolls</strong><span>₹4,800 • UPI Settled</span></div>
+          <div class="phone-item total"><strong>Your Share</strong><span>₹4,200</span></div>
+        </div>
+        <span class="float-pill p1">Auto-Packing Checklist</span>
+        <span class="float-pill p2">Budget Tracker</span>
+        <span class="float-pill p3">Shared Photo Pool</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Section -->
+  <section id="github" class="section section-tint">
+    <div class="container">
+      <h2 class="section-title">Hosted on GitHub Pages • Built by Travelers, for Travelers</h2>
+      <div class="github-card">
+        <div class="gh-info">
+          <div class="gh-repo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1b2a4a">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            <strong>chalo-travel/app</strong>
+          </div>
+          <div class="gh-stats">
+            <span>★ <em id="starCount">1,248</em> Stars</span>
+            <span>⑂ 184 Forks</span>
+            <span>MIT License</span>
+          </div>
+        </div>
+        <a href="https://github.com/iambhat/iambhat" target="_blank" rel="noopener" class="btn btn-outline-pill">
+          Contribute on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Download CTA Banner -->
+  <section id="download" class="cta-banner">
+    <div class="cta-wave-left"></div>
+    <div class="cta-wave-right"></div>
+    <div class="container cta-banner-inner">
+      <h2>Ready to explore India your way?</h2>
+      <div class="cta-row center">
+        <a href="#" class="badge-btn badge-dark-border">
+          <div class="badge-text">
+            <span class="badge-small">GET IT ON</span>
+            <span class="badge-large">Google Play</span>
+          </div>
+        </a>
+        <a href="#" class="badge-btn badge-dark-border">
+          <div class="badge-text">
+            <span class="badge-small">Download for</span>
+            <span class="badge-large">Android APK</span>
+          </div>
+        </a>
+      </div>
+      <p class="cta-footnote">Free, ad-free, and privacy-focused.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Explore</a>
+        <a href="#itinerary">How it Works</a>
+        <a href="#spotlight">Indian Routes</a>
+        <a href="about.html">About</a>
+        <a href="#github">GitHub</a>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <a href="#itinerary">Jaipur</a>
+        <a href="#itinerary">Agra</a>
+        <a href="#itinerary">Spiti Valley</a>
+        <a href="#itinerary">Kerala</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="#github">GitHub</a>
+        <a href="#">Twitter / X</a>
+        <a href="#">Play Store</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="#">MIT License</a>
+      </div>
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-orange">Zestour</span><span class="logo-navy">!</span>
+        </a>
+        <p>Made with ❤️ in India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
