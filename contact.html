@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Chalo!</title>
+  <meta name="description" content="Reach out to the Chalo! team for app support, bug reports, security disclosures, and privacy requests." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .page-hero {
+      background: var(--cream);
+      padding: 56px 0 44px;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-hero .eyebrow {
+      margin-bottom: 8px;
+    }
+    .page-hero h1 {
+      font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+      color: var(--navy);
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+    .page-hero p {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 1rem;
+    }
+    .doc-container {
+      width: min(860px, 92%);
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+    .doc-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    .doc-card h2 {
+      font-size: 1.28rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+    .doc-card h3 {
+      font-size: 1.02rem;
+      color: var(--navy);
+      margin: 18px 0 8px;
+    }
+    .doc-card p, .doc-card li {
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.65;
+      margin-bottom: 10px;
+    }
+    .doc-card ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    .doc-card a {
+      color: var(--orange);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .doc-card a:hover {
+      text-decoration: underline;
+    }
+    .meta-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      padding: 12px 16px;
+      border-radius: 10px;
+      margin-bottom: 28px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+    .info-box {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .info-box h3 {
+      margin-top: 0;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+    .info-box p {
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+    }
+    .nav-links a.active {
+      color: var(--orange);
+      font-weight: 600;
+    }
+    @media (max-width: 640px) {
+      .doc-card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-orange">Chalo</span><span class="logo-navy">!</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html#features">Explore</a>
+        <a href="index.html#itinerary">How it Works</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#download" class="btn btn-outline-pill">Download App (v2.1)</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Contact Us</p>
+      <h1>Questions, Bugs, or Feedback?</h1>
+      <p>Reach out for app support, APK security disclosures, privacy/data-deletion requests, or open-source collaboration.</p>
+    </div>
+  </section>
+
+  <main class="doc-container">
+    <article class="doc-card">
+      <h2>Best Ways to Reach Us</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>General Support &amp; Privacy</h3>
+          <p>Email: <a href="mailto:support@chalo.yourdomain.com">support@chalo.yourdomain.com</a></p>
+          <p>Use this address for account questions, privacy inquiries, and data-deletion requests.</p>
+        </div>
+        <div class="info-box">
+          <h3>Bug Reports &amp; Features</h3>
+          <p>GitHub: <a href="https://github.com/chalo-travel/app/issues" target="_blank" rel="noopener">Open an Issue</a></p>
+          <p>Include your Android version, app version, and steps to reproduce the issue.</p>
+        </div>
+        <div class="info-box">
+          <h3>Security Disclosures</h3>
+          <p>Please report potential vulnerabilities privately via email instead of posting them in a public issue.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="doc-card">
+      <h2>Expected Response Time</h2>
+      <p>We review emails and GitHub issues regularly and typically respond within <strong>2 to 4 business days</strong>. Please remember to replace <code>support@chalo.yourdomain.com</code> with your real domain email before publishing.</p>
+    </article>
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="index.html#features">Explore</a>
+        <a href="index.html#itinerary">How it Works</a>
+        <a href="index.html#spotlight">Indian Routes</a>
+        <a href="about.html">About Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <a href="index.html#itinerary">Jaipur</a>
+        <a href="index.html#itinerary">Agra</a>
+        <a href="index.html#itinerary">Spiti Valley</a>
+        <a href="index.html#itinerary">Kerala</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="https://github.com/chalo-travel/app" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="index.html#download">Play Store</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="https://github.com/chalo-travel/app/blob/main/LICENSE" target="_blank" rel="noopener">MIT License (Code)</a>
+      </div>
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-orange">Chalo</span><span class="logo-navy">!</span>
+        </a>
+        <p>Made with ❤️ in India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

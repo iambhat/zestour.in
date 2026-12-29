@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Chalo!</title>
+  <meta name="description" content="Learn about Chalo!, the open-source Android trip planner built for Indian routes, offline travel, and group expense splitting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .page-hero {
+      background: var(--cream);
+      padding: 56px 0 44px;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-hero .eyebrow {
+      margin-bottom: 8px;
+    }
+    .page-hero h1 {
+      font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+      color: var(--navy);
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+    .page-hero p {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 1rem;
+    }
+    .doc-container {
+      width: min(860px, 92%);
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+    .doc-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    .doc-card h2 {
+      font-size: 1.28rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+    .doc-card h3 {
+      font-size: 1.02rem;
+      color: var(--navy);
+      margin: 18px 0 8px;
+    }
+    .doc-card p, .doc-card li {
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.65;
+      margin-bottom: 10px;
+    }
+    .doc-card ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    .doc-card a {
+      color: var(--orange);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .doc-card a:hover {
+      text-decoration: underline;
+    }
+    .meta-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      padding: 12px 16px;
+      border-radius: 10px;
+      margin-bottom: 28px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+    .info-box {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .info-box h3 {
+      margin-top: 0;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+    .info-box p {
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+    }
+    .nav-links a.active {
+      color: var(--orange);
+      font-weight: 600;
+    }
+    @media (max-width: 640px) {
+      .doc-card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-orange">Chalo</span><span class="logo-navy">!</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html#features">Explore</a>
+        <a href="index.html#itinerary">How it Works</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#download" class="btn btn-outline-pill">Download App (v2.1)</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">About Us</p>
+      <h1>Built for Real Indian Travel</h1>
+      <p>Chalo! is an Android trip planner crafted to make group trips, solo backpacking, and family yatras simple, offline-ready, and easy to split in Rupees.</p>
+    </div>
+  </section>
+
+  <main class="doc-container">
+    <article class="doc-card">
+      <h2>Why We Built Chalo!</h2>
+      <p>Planning a trip across India usually means juggling train apps, scattered chat threads, spreadsheet budgets, and screenshots for areas with zero cellular coverage. Chalo! brings route planning, day-by-day itineraries, packing checklists, and expense splitting into one fast, distraction-free Android experience.</p>
+    </article>
+
+    <article class="doc-card">
+      <h2>How It Is Built</h2>
+      <p>Chalo! is developed natively for Android with a focus on speed, battery efficiency, and clean Material-inspired design:</p>
+      <ul>
+        <li><strong>Language &amp; UI:</strong> Kotlin and Jetpack Compose for responsive, modern screens.</li>
+        <li><strong>Offline-First Mindset:</strong> Trip legs, checklists, and saved route notes are structured to remain accessible even in low-connectivity regions like Spiti or the Western Ghats.</li>
+        <li><strong>Open Source:</strong> Source code is hosted publicly under the MIT License so travelers and developers can inspect, report bugs, or contribute improvements.</li>
+      </ul>
+    </article>
+
+    <article class="doc-card">
+      <h2>Releases &amp; APK Verification</h2>
+      <p>Always download official APK builds from our verified GitHub Releases page or Google Play listing. Checksums (SHA-256) are published alongside each release tag so you can verify file integrity before installing.</p>
+      <div class="cta-row" style="margin-top: 16px;">
+        <a href="https://github.com/chalo-travel/app/releases" target="_blank" rel="noopener" class="btn btn-outline-pill">View GitHub Releases</a>
+        <a href="contact.html" class="btn btn-outline-pill">Get in Touch</a>
+      </div>
+    </article>
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="index.html#features">Explore</a>
+        <a href="index.html#itinerary">How it Works</a>
+        <a href="index.html#spotlight">Indian Routes</a>
+        <a href="about.html">About Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <a href="index.html#itinerary">Jaipur</a>
+        <a href="index.html#itinerary">Agra</a>
+        <a href="index.html#itinerary">Spiti Valley</a>
+        <a href="index.html#itinerary">Kerala</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="https://github.com/chalo-travel/app" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="index.html#download">Play Store</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="https://github.com/chalo-travel/app/blob/main/LICENSE" target="_blank" rel="noopener">MIT License (Code)</a>
+      </div>
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-orange">Chalo</span><span class="logo-navy">!</span>
+        </a>
+        <p>Made with ❤️ in India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
